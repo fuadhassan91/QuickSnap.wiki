@@ -12,5 +12,20 @@ Game Name : Battlefield 10
 
 - The game will be in 2D style with sound effects and different colors 
 
+# Game screens and flow
+
+
+
+
+# User Interface
+
+
+# Gameplay
+
+
+# Assets
+
+- Images of Ships, Explosion sound effects, Arrow images, Splash Screen
+
 
 
