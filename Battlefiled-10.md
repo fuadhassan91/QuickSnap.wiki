@@ -1,4 +1,4 @@
-![](https://drive.google.com/open?id=0BxRaEOKTQDLiMGlfcWRjSUk5Wmc)https://drive.google.com/open?id=0BxRaEOKTQDLifkxxUDZUdWlHZTFXRFdHZE5pVDFRRXBMbzlmUTZTdVRqYU1uSVN5SUh0VGs
+
 
 # Team and Title Details
 
@@ -15,9 +15,11 @@ Game Name : Battlefield 10
 - The game will be in 2D style with sound effects and different colors 
 
 # Game screens and flow
+- Game Screen
+https://drive.google.com/open?id=0BxRaEOKTQDLifkxxUDZUdWlHZTFXRFdHZE5pVDFRRXBMbzlmUTZTdVRqYU1uSVN5SUh0VGs
 
-
-
+-Flow
+https://drive.google.com/open?id=0BxRaEOKTQDLiMGlfcWRjSUk5Wmc
 
 # User Interface
 
