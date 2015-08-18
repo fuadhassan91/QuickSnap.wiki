@@ -1,1 +1,12 @@
-Welcome to the QuickSnap wiki!
+# Team and Title Details
+
+-	Fuad
+-	Heshan
+
+Overview of the gameplay
+
+Game Name : Battlefield 10
+-	First person shooter game cops and criminals, the game also offer a multiplayer mode where 30 user can fight (15 each group) 
+
+-	PC, PlayStation (PS3,PS4)
+-	
