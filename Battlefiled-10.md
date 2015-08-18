@@ -8,9 +8,9 @@
 Game Name : Battlefield 10
 -	First person shooter game cops and criminals, the game also offer a multiplayer mode where 30 user can fight (15 each group)
 
-PC, PlayStation (PS3, PS4)
+- PC, PlayStation (PS3, PS4)
 
-The game will be in 2D style with sound effects and different colors 
+- The game will be in 2D style with sound effects and different colors 
 
 
 
