@@ -25,7 +25,7 @@ https://drive.google.com/open?id=0BxRaEOKTQDLiMGlfcWRjSUk5Wmc
 
 
 # Gameplay
-
+- The game only allows certain keys, eg, when the Plays click the fire button it can only be triggered once 
 
 # Assets
 
