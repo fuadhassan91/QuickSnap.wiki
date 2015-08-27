@@ -34,7 +34,13 @@ Game Name : Battlefield 10
 
 # User Interface
 
-https://drive.google.com/open?id=0BxRaEOKTQDLiflZCOVhCY2VrdDhrM19Dbnd2bTFfMWpmcE5hV0NJQUh2ZGxsTm16WW1vNGM
+![slide2](https://cloud.githubusercontent.com/assets/13742957/9513044/f7584e24-4ccd-11e5-8926-63e6ab04c4d0.JPG)
+![slide3](https://cloud.githubusercontent.com/assets/13742957/9513045/f786fc1a-4ccd-11e5-8c86-a408fd2b48dc.JPG)
+![slide4](https://cloud.githubusercontent.com/assets/13742957/9513046/f7b5356c-4ccd-11e5-9c1c-0619667b74a0.JPG)
+![slide5](https://cloud.githubusercontent.com/assets/13742957/9513048/f7b78880-4ccd-11e5-9a60-c40b3005cf33.JPG)
+![slide6](https://cloud.githubusercontent.com/assets/13742957/9513049/f7b799d8-4ccd-11e5-800f-8f7e07912c06.JPG)
+![slide1](https://cloud.githubusercontent.com/assets/13742957/9513047/f7b59f8e-4ccd-11e5-88cf-dd0709a405d4.JPG)
+
 
 # Gameplay
 - The game only allows certain keys, eg, when the Plays click the fire button it can only be triggered once 
